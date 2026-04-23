@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — Главная</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="location.href='index.html'">LUM<span>IÈRE</span></div>
+  <nav>
+    <a href="index.html" class="active">Главная</a>
+    <a href="pages/movies.html">Фильмы</a>
+    <a href="pages/booking.html">Купить билет</a>
+    <a href="pages/about.html">О нас</a>
+    <a href="pages/support.html">Поддержка</a>
+    
+  </nav>
+  <div class="hamburger" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Главная</a>
+  <a href="pages/movies.html">Фильмы</a>
+  <a href="pages/booking.html">Купить билет</a>
+  <a href="pages/about.html">О нас</a>
+  <a href="pages/support.html">Поддержка</a>
+  
+</div>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="film-strip">
+    <div class="film-frames">
+      <div class="film-frame ff1"></div><div class="film-frame ff2"></div>
+      <div class="film-frame ff3"></div><div class="film-frame ff4"></div>
+      <div class="film-frame ff5"></div><div class="film-frame ff6"></div>
+      <div class="film-frame ff2"></div><div class="film-frame ff1"></div>
+      <div class="film-frame ff4"></div><div class="film-frame ff3"></div>
+      <div class="film-frame ff1"></div><div class="film-frame ff2"></div>
+      <div class="film-frame ff5"></div><div class="film-frame ff6"></div>
+      <div class="film-frame ff3"></div><div class="film-frame ff4"></div>
+    </div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">✦ Кинотеатр премиум-класса ✦</p>
+    <h1>Искусство<br><em>большого</em><br>экрана</h1>
+    <p>Погрузитесь в мир кино с безупречным звуком Dolby Atmos, экраном 4K и роскошными креслами.</p>
+    <div class="hero-btns">
+      <a href="pages/movies.html" class="btn-primary">Смотреть репертуар</a>
+      <a href="pages/booking.html" class="btn-outline">Купить билет</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <h2 class="section-title">Сейчас в <span>прокате</span></h2>
+    <a class="section-link" href="pages/movies.html">Все фильмы →</a>
+  </div>
+  <div class="movies-grid">
+    <div class="movie-card" onclick="location.href='pages/booking.html'">
+      <div class="movie-poster">
+        <div class="movie-poster-img" style="background:linear-gradient(135deg,#1a0a1a,#2d1040)">🌌</div>
+        <span class="movie-badge">4K</span>
+      </div>
+      <div class="movie-info">
+        <p class="movie-genre">Фантастика</p>
+        <h3 class="movie-title">Межзвёздный Рубеж</h3>
+        <div class="movie-meta"><span class="movie-rating">★ 8.9</span><span class="movie-dur">2ч 47м</span></div>
+      </div>
+      <div class="movie-overlay">
+        <a href="pages/booking.html" class="btn-primary">Купить билет</a>
+        <a href="pages/movies.html" class="btn-outline" style="font-size:11px;padding:10px 20px">Подробнее</a>
+      </div>
+    </div>
+    <div class="movie-card" onclick="location.href='pages/booking.html'">
+      <div class="movie-poster">
+        <div class="movie-poster-img" style="background:linear-gradient(135deg,#1a0808,#3d1515)">🔥</div>
+        <span class="movie-badge">Dolby</span>
+      </div>
+      <div class="movie-info">
+        <p class="movie-genre">Боевик</p>
+        <h3 class="movie-title">Пепел и Сталь</h3>
+        <div class="movie-meta"><span class="movie-rating">★ 7.8</span><span class="movie-dur">2ч 12м</span></div>
+      </div>
+      <div class="movie-overlay">
+        <a href="pages/booking.html" class="btn-primary">Купить билет</a>
+        <a href="pages/movies.html" class="btn-outline" style="font-size:11px;padding:10px 20px">Подробнее</a>
+      </div>
+    </div>
+    <div class="movie-card" onclick="location.href='pages/booking.html'">
+      <div class="movie-poster">
+        <div class="movie-poster-img" style="background:linear-gradient(135deg,#080a1a,#101530)">🌊</div>
+        <span class="movie-badge">IMAX</span>
+      </div>
+      <div class="movie-info">
+        <p class="movie-genre">Драма</p>
+        <h3 class="movie-title">Глубина Синевы</h3>
+        <div class="movie-meta"><span class="movie-rating">★ 9.1</span><span class="movie-dur">1ч 58м</span></div>
+      </div>
+      <div class="movie-overlay">
+        <a href="pages/booking.html" class="btn-primary">Купить билет</a>
+        <a href="pages/movies.html" class="btn-outline" style="font-size:11px;padding:10px 20px">Подробнее</a>
+      </div>
+    </div>
+    <div class="movie-card" onclick="location.href='pages/booking.html'">
+      <div class="movie-poster">
+        <div class="movie-poster-img" style="background:linear-gradient(135deg,#0a1a0a,#153020)">🌿</div>
+      </div>
+      <div class="movie-info">
+        <p class="movie-genre">Анимация</p>
+        <h3 class="movie-title">Лесные Духи</h3>
+        <div class="movie-meta"><span class="movie-rating">★ 8.4</span><span class="movie-dur">1ч 42м</span></div>
+      </div>
+      <div class="movie-overlay">
+        <a href="pages/booking.html" class="btn-primary">Купить билет</a>
+        <a href="pages/movies.html" class="btn-outline" style="font-size:11px;padding:10px 20px">Подробнее</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section why-section">
+  <div class="section-header">
+    <h2 class="section-title">Почему <span>Lumière?</span></h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card"><div class="why-icon">🎬</div><h3>IMAX & 4K Laser</h3><p>Кристально чёткое изображение на экранах до 25 метров с лазерными проекторами последнего поколения.</p></div>
+    <div class="why-card"><div class="why-icon">🔊</div><h3>Dolby Atmos</h3><p>Объёмный звук с 64 каналами — звук движется вокруг вас в трёхмерном пространстве.</p></div>
+    <div class="why-card"><div class="why-icon">👑</div><h3>VIP-залы</h3><p>Кожаные кресла-реклайнеры, персональный сервис и расширенное меню прямо на ваше место.</p></div>
+    <div class="why-card"><div class="why-icon">📱</div><h3>Онлайн-бронирование</h3><p>Выбирайте места и покупайте билеты онлайн. Оплата картой, Kaspi Pay или наличными.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">LUM<span>IÈRE</span></span>
+      <p>Кинотеатр премиум-класса в Алматы. Лучшее кино в окружении роскоши и безупречного звука.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Навигация</h4>
+      <a href="index.html">Главная</a><a href="pages/movies.html">Репертуар</a>
+      <a href="pages/booking.html">Купить билет</a><a href="pages/about.html">О нас</a>
+    </div>
+    <div class="footer-col">
+      <h4>Услуги</h4>
+      <a href="#">Аренда зала</a><a href="#">Корпоративы</a>
+      <a href="#">VIP-просмотр</a><a href="#">Подарочные карты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Помощь</h4>
+      <a href="pages/support.html">Тех. поддержка</a><a href="pages/support.html">Возврат билетов</a>
+      <a href="pages/support.html">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Lumière. Все права защищены.</p>
+    <p>Политика конфиденциальности · Условия использования</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span class="toast-icon" id="toastIcon">✓</span><span id="toastMsg"></span></div>
+<script src="main.js"></script>
+</body>
+</html>

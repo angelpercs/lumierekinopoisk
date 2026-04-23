@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — О нас</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="location.href='../index.html'">LUM<span>IÈRE</span></div>
+  <nav>
+    <a href="../index.html">Главная</a>
+    <a href="movies.html">Фильмы</a>
+    <a href="booking.html">Купить билет</a>
+    <a href="about.html" class="active">О нас</a>
+    <a href="support.html">Поддержка</a>
+    
+  </nav>
+  <div class="hamburger" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Главная</a>
+  <a href="movies.html">Фильмы</a>
+  <a href="booking.html">Купить билет</a>
+  <a href="about.html">О нас</a>
+  <a href="support.html">Поддержка</a>
+  
+</div>
+
+<div class="about-hero">
+  <h1>О <em>Lumière</em></h1>
+  <p>Мы создаём не просто кинотеатр — мы создаём пространство, где каждый фильм становится незабываемым событием.</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">12</div><div class="stat-label">Лет в Алматы</div></div>
+  <div class="stat-item"><div class="stat-num">8</div><div class="stat-label">Залов</div></div>
+  <div class="stat-item"><div class="stat-num">1М+</div><div class="stat-label">Гостей в год</div></div>
+  <div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">Фильмов в год</div></div>
+</div>
+
+<div class="about-content">
+
+  <div class="about-grid">
+    <div class="about-text">
+      <h2>Наша <span>история</span></h2>
+      <p>Lumière был основан в 2013 году с одной целью — создать в Алматы кинотеатр, который станет настоящим храмом киноискусства. Мы назвали его в честь братьев Люмьер — изобретателей кинематографа.</p>
+      <p>За 12 лет работы мы стали домом для кинолюбителей города. Наши залы оснащены проекторами 4K лазерного типа, системой Dolby Atmos и экранами IMAX.</p>
+      <p>Мы верим, что кино — это больше, чем развлечение. Это способ почувствовать чужую жизнь и вернуться домой немного другим человеком.</p>
+    </div>
+    <div class="about-visual">🎬</div>
+  </div>
+
+  <div class="about-grid" style="direction:rtl">
+    <div class="about-text" style="direction:ltr">
+      <h2>Наши <span>технологии</span></h2>
+      <p>8 залов с форматами: IMAX, 4K Laser, Dolby Cinema и стандартные. VIP-зал с кожаными реклайнерами и персональным сервисом.</p>
+      <p>Звук Dolby Atmos с объёмным 3D-звучанием создаёт эффект полного погружения в фильм.</p>
+      <p>Все проекторы регулярно калибруются по стандарту DCI для максимальной точности цветопередачи.</p>
+    </div>
+    <div class="about-visual" style="direction:ltr">🔊</div>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <h2>Наша <span>миссия</span></h2>
+      <p>Мы делаем поход в кино особым событием. Каждая деталь продумана: от дизайна интерьера до температуры в зале.</p>
+      <p>Lumière — это место для свиданий, семейных вечеров, корпоративных мероприятий и тихих одиночных просмотров любимых фильмов.</p>
+    </div>
+    <div class="about-visual">🎭</div>
+  </div>
+
+  <div class="team-section">
+    <h2>Наша <span>команда</span></h2>
+    <div class="team-grid">
+      <div class="team-card"><div class="team-avatar">👨‍💼</div><div class="team-name">Азамат Сейтов</div><div class="team-role">Генеральный директор</div></div>
+      <div class="team-card"><div class="team-avatar">👩‍🎨</div><div class="team-name">Аида Нурланова</div><div class="team-role">Арт-директор</div></div>
+      <div class="team-card"><div class="team-avatar">👨‍🔧</div><div class="team-name">Дамир Ахметов</div><div class="team-role">Технический директор</div></div>
+      <div class="team-card"><div class="team-avatar">👩‍💻</div><div class="team-name">Дина Касымова</div><div class="team-role">Менеджер по маркетингу</div></div>
+      <div class="team-card"><div class="team-avatar">👨‍🍳</div><div class="team-name">Арман Жаксыбеков</div><div class="team-role">Шеф-повар ресторана</div></div>
+      <div class="team-card"><div class="team-avatar">👩‍🎤</div><div class="team-name">Лаура Бекова</div><div class="team-role">Менеджер по событиям</div></div>
+      <div class="team-card"><div class="team-avatar">👨‍💻</div><div class="team-name">Темур Исаев</div><div class="team-role">Технолог звука</div></div>
+      <div class="team-card"><div class="team-avatar">👩‍🏫</div><div class="team-name">Жанна Омарова</div><div class="team-role">Менеджер по работе с гостями</div></div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">LUM<span>IÈRE</span></span>
+      <p>Кинотеатр премиум-класса в Алматы. Лучшее кино в окружении роскоши и безупречного звука.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Навигация</h4>
+      <a href="../index.html">Главная</a><a href="movies.html">Репертуар</a>
+      <a href="booking.html">Купить билет</a><a href="about.html">О нас</a>
+    </div>
+    <div class="footer-col">
+      <h4>Услуги</h4>
+      <a href="#">Аренда зала</a><a href="#">Корпоративы</a>
+      <a href="#">VIP-просмотр</a><a href="#">Подарочные карты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Помощь</h4>
+      <a href="support.html">Тех. поддержка</a><a href="support.html">Возврат билетов</a>
+      <a href="support.html">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Lumière. Все права защищены.</p>
+    <p>Политика конфиденциальности · Условия использования</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span class="toast-icon" id="toastIcon">✓</span><span id="toastMsg"></span></div>
+<script src="../main.js"></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — Бронирование</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="location.href='../index.html'">LUM<span>IÈRE</span></div>
+  <nav>
+    <a href="../index.html">Главная</a>
+    <a href="movies.html">Фильмы</a>
+    <a href="booking.html" class="active">Купить билет</a>
+    <a href="about.html">О нас</a>
+    <a href="support.html">Поддержка</a>
+    
+  </nav>
+  <div class="hamburger" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Главная</a>
+  <a href="movies.html">Фильмы</a>
+  <a href="booking.html">Купить билет</a>
+  <a href="about.html">О нас</a>
+  <a href="support.html">Поддержка</a>
+  
+</div>
+
+<div class="page-hero">
+  <h1>Бронирование <span>билетов</span></h1>
+  <p>Выберите фильм, сеанс и лучшие места для вас</p>
+</div>
+
+<div class="booking-layout">
+  <div class="booking-main">
+
+    <div class="booking-steps">
+      <div class="step active" id="step1" onclick="goStep(1)"><div class="step-num">1</div> Фильм</div>
+      <div class="step-line"></div>
+      <div class="step" id="step2" onclick="goStep(2)"><div class="step-num">2</div> Сеанс</div>
+      <div class="step-line"></div>
+      <div class="step" id="step3" onclick="goStep(3)"><div class="step-num">3</div> Места</div>
+      <div class="step-line"></div>
+      <div class="step" id="step4" onclick="goStep(4)"><div class="step-num">4</div> Оплата</div>
+    </div>
+
+    <div class="booking-step-content active" id="bstep1">
+      <span class="sub-label">Шаг 1 из 4</span>
+      <h2 class="booking-title">Выберите фильм</h2>
+      <div class="movie-select-grid">
+        <div class="movie-select-card selected" id="ms1" onclick="selectMovie(1)">
+          <span class="msc-emoji">🌌</span>
+          <div class="msc-info"><h3>Межзвёздный Рубеж</h3><p>2ч 47м · 12+</p><span class="tag gold" style="display:inline-block;margin-top:6px">4K IMAX</span></div>
+        </div>
+        <div class="movie-select-card" id="ms2" onclick="selectMovie(2)">
+          <span class="msc-emoji">🔥</span>
+          <div class="msc-info"><h3>Пепел и Сталь</h3><p>2ч 12м · 16+</p><span class="tag" style="display:inline-block;margin-top:6px">Dolby</span></div>
+        </div>
+        <div class="movie-select-card" id="ms3" onclick="selectMovie(3)">
+          <span class="msc-emoji">🌊</span>
+          <div class="msc-info"><h3>Глубина Синевы</h3><p>1ч 58м · 6+</p><span class="tag gold" style="display:inline-block;margin-top:6px">IMAX</span></div>
+        </div>
+        <div class="movie-select-card" id="ms4" onclick="selectMovie(4)">
+          <span class="msc-emoji">🌿</span>
+          <div class="msc-info"><h3>Лесные Духи</h3><p>1ч 42м · 0+</p><span class="tag" style="display:inline-block;margin-top:6px">2D</span></div>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="goStep(2)">Далее → Выбрать сеанс</button>
+    </div>
+
+    
+    <div class="booking-step-content" id="bstep2">
+      <span class="sub-label">Шаг 2 из 4</span>
+      <h2 class="booking-title">Выберите дату и сеанс</h2>
+      <div style="display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap">
+        <button class="filter-btn active" onclick="setDateBtn(this,'Пт 19')">Пт 19 мар</button>
+        <button class="filter-btn" onclick="setDateBtn(this,'Сб 20')">Сб 20 мар</button>
+        <button class="filter-btn" onclick="setDateBtn(this,'Вс 21')">Вс 21 мар</button>
+        <button class="filter-btn" onclick="setDateBtn(this,'Пн 22')">Пн 22 мар</button>
+        <button class="filter-btn" onclick="setDateBtn(this,'Вт 23')">Вт 23 мар</button>
+      </div>
+      <div class="sessions-grid">
+        <div class="session-btn selected" onclick="selectSession(this,'10:30','Зал 1 · IMAX',1800)">
+          <div class="session-time">10:30</div><div class="session-hall">Зал 1 · IMAX</div><div class="session-price">от 1 800 ₸</div>
+        </div>
+        <div class="session-btn" onclick="selectSession(this,'13:15','Зал 2 · 4K',1500)">
+          <div class="session-time">13:15</div><div class="session-hall">Зал 2 · 4K</div><div class="session-price">от 1 500 ₸</div>
+        </div>
+        <div class="session-btn" onclick="selectSession(this,'16:45','Зал 3 · Dolby',1600)">
+          <div class="session-time">16:45</div><div class="session-hall">Зал 3 · Dolby</div><div class="session-price">от 1 600 ₸</div>
+        </div>
+        <div class="session-btn" onclick="selectSession(this,'19:00','Зал 1 · IMAX',2000)">
+          <div class="session-time">19:00</div><div class="session-hall">Зал 1 · IMAX</div><div class="session-price">от 2 000 ₸</div>
+        </div>
+        <div class="session-btn" onclick="selectSession(this,'21:30','Зал 2 · VIP',2200)">
+          <div class="session-time">21:30</div><div class="session-hall">Зал 2 · VIP</div><div class="session-price">от 2 200 ₸</div>
+        </div>
+        <div class="session-btn" onclick="selectSession(this,'23:45','Зал 3 · 2D',1400)">
+          <div class="session-time">23:45</div><div class="session-hall">Зал 3 · 2D</div><div class="session-price">от 1 400 ₸</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px">
+        <button class="btn-outline" onclick="goStep(1)">← Назад</button>
+        <button class="btn-primary" onclick="goStep(3)">Далее → Выбрать места</button>
+      </div>
+    </div>
+
+    <div class="booking-step-content" id="bstep3">
+      <span class="sub-label">Шаг 3 из 4</span>
+      <h2 class="booking-title">Выберите места</h2>
+      <div class="screen-label">
+        <div class="screen"></div>
+        <p class="screen-text">Экран</p>
+      </div>
+      <div class="seat-map" id="seatMap"></div>
+      <div class="seat-legend">
+        <div class="legend-item"><div class="legend-box avail"></div> Свободно</div>
+        <div class="legend-item"><div class="legend-box sel"></div> Выбрано</div>
+        <div class="legend-item"><div class="legend-box tak"></div> Занято</div>
+        <div class="legend-item"><div class="legend-box vip"></div> VIP</div>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:24px">
+        <button class="btn-outline" onclick="goStep(2)">← Назад</button>
+        <button class="btn-primary" id="toPayBtn" onclick="goStep(4)" disabled style="opacity:0.5;cursor:not-allowed">Далее → Оплата</button>
+      </div>
+    </div>
+
+
+    <div class="booking-step-content" id="bstep4">
+      <span class="sub-label">Шаг 4 из 4</span>
+      <h2 class="booking-title">Оплата</h2>
+      <div style="max-width:480px">
+        <div style="display:flex;gap:8px;margin-bottom:24px">
+          <button class="filter-btn active" onclick="setPayMethod(this,'card')">💳 Карта</button>
+          <button class="filter-btn" onclick="setPayMethod(this,'kaspi')">📱 Kaspi</button>
+          <button class="filter-btn" onclick="setPayMethod(this,'cash')">💵 Наличные</button>
+        </div>
+        <div id="cardForm">
+          <div class="form-group"><label>Номер карты</label><input type="text" placeholder="0000 0000 0000 0000" maxlength="19" oninput="fmtCard(this)"></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div class="form-group"><label>Срок действия</label><input type="text" placeholder="MM / ГГ" maxlength="7"></div>
+            <div class="form-group"><label>CVV</label><input type="text" placeholder="•••" maxlength="3"></div>
+          </div>
+          <div class="form-group"><label>Имя владельца</label><input type="text" placeholder="IVAN IVANOV"></div>
+        </div>
+        <div id="kaspiForm" style="display:none;text-align:center;padding:32px 0">
+          <div style="font-size:48px;margin-bottom:16px">📱</div>
+          <p style="color:var(--text-muted);margin-bottom:16px">Введите номер телефона для оплаты через Kaspi Pay</p>
+          <div class="form-group" style="max-width:280px;margin:0 auto"><input type="tel" placeholder="+7 (___) ___-__-__"></div>
+        </div>
+        <div id="cashForm" style="display:none;text-align:center;padding:32px 0">
+          <div style="font-size:48px;margin-bottom:16px">🏧</div>
+          <p style="color:var(--text-muted)">Оплатите на кассе при предъявлении кода бронирования. Заказ зарезервирован на 30 минут.</p>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:8px">
+          <button class="btn-outline" onclick="goStep(3)">← Назад</button>
+          <button class="btn-primary" onclick="completePurchase()">Оплатить и получить билеты</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-step-content" id="bstep5">
+      <div class="ticket-success">
+        <div class="icon">🎟️</div>
+        <h2>Билеты <span>оформлены!</span></h2>
+        <p>Ваши билеты отправлены на email. Приятного просмотра!</p>
+        <div class="ticket-card">
+          <div class="ticket-top">
+            <p class="ticket-movie" id="t-movie">—</p>
+            <div class="ticket-details">
+              <div class="ticket-detail-item"><div class="d-label">Дата</div><div id="t-date">—</div></div>
+              <div class="ticket-detail-item"><div class="d-label">Сеанс</div><div id="t-time">—</div></div>
+              <div class="ticket-detail-item"><div class="d-label">Зал</div><div id="t-hall">—</div></div>
+              <div class="ticket-detail-item"><div class="d-label">Сумма</div><div id="t-total" style="color:var(--gold);font-weight:600">—</div></div>
+            </div>
+          </div>
+          <div class="ticket-bottom">
+            <div class="d-label" style="margin-bottom:10px;text-align:center">Ваши места</div>
+            <div class="ticket-seats" id="t-seats"></div>
+          </div>
+        </div>
+        <button class="btn-primary" onclick="resetBooking()">Купить ещё билеты</button>
+      </div>
+    </div>
+
+  </div>
+
+ 
+  <div class="order-summary">
+    <h3>Ваш заказ</h3>
+    <div class="order-row"><span class="label">Фильм</span><span class="value" id="sum-movie">Межзвёздный Рубеж</span></div>
+    <div class="order-row"><span class="label">Дата</span><span class="value" id="sum-date">Пт 19 мар</span></div>
+    <div class="order-row"><span class="label">Сеанс</span><span class="value" id="sum-time">10:30</span></div>
+    <div class="order-row"><span class="label">Зал</span><span class="value" id="sum-hall">Зал 1 · IMAX</span></div>
+    <hr class="order-divider">
+    <div class="order-row"><span class="label">Мест выбрано</span><span class="value" id="sum-seats">0</span></div>
+    <div class="order-row"><span class="label">Цена за место</span><span class="value" id="sum-price">1 800 ₸</span></div>
+    <div class="order-row"><span class="label">Сервисный сбор</span><span class="value">200 ₸</span></div>
+    <hr class="order-divider">
+    <div class="order-total"><span>Итого</span><span class="price" id="sum-total">200 ₸</span></div>
+    <div class="promo-input">
+      <input type="text" placeholder="Промокод" id="promoInput">
+      <button onclick="applyPromo()">Применить</button>
+    </div>
+    <button class="btn-primary" style="width:100%" onclick="goStep(4)">Перейти к оплате</button>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">LUM<span>IÈRE</span></span>
+      <p>Кинотеатр премиум-класса в Алматы. Лучшее кино в окружении роскоши и безупречного звука.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Навигация</h4>
+      <a href="../index.html">Главная</a><a href="movies.html">Репертуар</a>
+      <a href="booking.html">Купить билет</a><a href="about.html">О нас</a>
+    </div>
+    <div class="footer-col">
+      <h4>Услуги</h4>
+      <a href="#">Аренда зала</a><a href="#">Корпоративы</a>
+      <a href="#">VIP-просмотр</a><a href="#">Подарочные карты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Помощь</h4>
+      <a href="support.html">Тех. поддержка</a><a href="support.html">Возврат билетов</a>
+      <a href="support.html">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Lumière. Все права защищены.</p>
+    <p>Политика конфиденциальности · Условия использования</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span class="toast-icon" id="toastIcon">✓</span><span id="toastMsg"></span></div>
+<script src="../main.js"></script>
+</body>
+</html>

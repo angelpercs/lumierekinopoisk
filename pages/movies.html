@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — Фильмы</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="location.href='../index.html'">LUM<span>IÈRE</span></div>
+  <nav>
+    <a href="../index.html">Главная</a>
+    <a href="movies.html" class="active">Фильмы</a>
+    <a href="booking.html">Купить билет</a>
+    <a href="about.html">О нас</a>
+    <a href="support.html">Поддержка</a>
+    
+  </nav>
+  <div class="hamburger" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Главная</a>
+  <a href="movies.html">Фильмы</a>
+  <a href="booking.html">Купить билет</a>
+  <a href="about.html">О нас</a>
+  <a href="support.html">Поддержка</a>
+  
+</div>
+
+<div class="page-hero">
+  <h1>Наш <span>Репертуар</span></h1>
+  <p>Выберите фильм и забронируйте лучшие места уже сейчас</p>
+</div>
+
+<div class="filters">
+  <button class="filter-btn active" onclick="filterMovies(this,'all')">Все фильмы</button>
+  <button class="filter-btn" onclick="filterMovies(this,'now')">Сейчас в кино</button>
+  <button class="filter-btn" onclick="filterMovies(this,'soon')">Скоро</button>
+  <button class="filter-btn" onclick="filterMovies(this,'action')">Боевик</button>
+  <button class="filter-btn" onclick="filterMovies(this,'drama')">Драма</button>
+  <button class="filter-btn" onclick="filterMovies(this,'sci')">Фантастика</button>
+  <button class="filter-btn" onclick="filterMovies(this,'anim')">Анимация</button>
+  <button class="filter-btn" onclick="filterMovies(this,'thriller')">Триллер</button>
+</div>
+
+<div class="movies-list">
+  <div class="movies-grid-full" id="moviesGrid">
+
+    <div class="movie-card-full" data-genre="sci" data-status="now" onclick="location.href='booking.html'">
+      <div class="mcf-poster" style="background:linear-gradient(135deg,#1a0a1a,#2d1040)">🌌</div>
+      <div class="mcf-body">
+        <div class="mcf-tags"><span class="tag gold">4K IMAX</span><span class="tag">Фантастика</span><span class="tag">12+</span></div>
+        <h3 class="mcf-title">Межзвёздный Рубеж</h3>
+        <p class="mcf-desc">Последний пилот человечества отправляется на край известной вселенной, чтобы найти новый дом для умирающей Земли.</p>
+        <div class="mcf-footer"><span class="mcf-rating">★ 8.9 / 10</span><span class="mcf-info">2ч 47м · США · 2025</span></div>
+      </div>
+    </div>
+
+    <div class="movie-card-full" data-genre="action" data-status="now" onclick="location.href='booking.html'">
+      <div class="mcf-poster" style="background:linear-gradient(135deg,#1a0808,#3d1515)">🔥</div>
+      <div class="mcf-body">
+        <div class="mcf-tags"><span class="tag gold">Dolby Atmos</span><span class="tag">Боевик</span><span class="tag">16+</span></div>
+        <h3 class="mcf-title">Пепел и Сталь</h3>
+        <p class="mcf-desc">Бывший агент спецслужб вынужден вернуться к опасной жизни, когда его прошлое настигает его в самый неожиданный момент.</p>
+        <div class="mcf-footer"><span class="mcf-rating">★ 7.8 / 10</span><span class="mcf-info">2ч 12м · Великобритания · 2025</span></div>
+      </div>
+    </div>
+
+    <div class="movie-card-full" data-genre="drama" data-status="now" onclick="location.href='booking.html'">
+      <div class="mcf-poster" style="background:linear-gradient(135deg,#080a1a,#101530)">🌊</div>
+      <div class="mcf-body">
+        <div class="mcf-tags"><span class="tag gold">IMAX</span><span class="tag">Драма</span><span class="tag">6+</span></div>
+        <h3 class="mcf-title">Глубина Синевы</h3>
+        <p class="mcf-desc">История любви двух океанографов, чьи жизни переплетаются в водах Тихого океана среди загадочных морских существ.</p>
+        <div class="mcf-footer"><span class="mcf-rating">★ 9.1 / 10</span><span class="mcf-info">1ч 58м · Франция · 2024</span></div>
+      </div>
+    </div>
+
+    <div class="movie-card-full" data-genre="anim" data-status="now" onclick="location.href='booking.html'">
+      <div class="mcf-poster" style="background:linear-gradient(135deg,#0a1a0a,#153020)">🌿</div>
+      <div class="mcf-body">
+        <div class="mcf-tags"><span class="tag">Анимация</span><span class="tag">0+</span></div>
+        <h3 class="mcf-title">Лесные Духи</h3>
+        <p class="mcf-desc">Очаровательная сказка о девочке, которая умеет говорить с деревьями и должна спасти древний лес от разрушения.</p>
+        <div class="mcf-footer"><span class="mcf-rating">★ 8.4 / 10</span><span class="mcf-info">1ч 42м · Япония · 2025</span></div>
+      </div>
+    </div>
+
+    <div class="movie-card-full" data-genre="thriller" data-status="soon" onclick="location.href='booking.html'">
+      <div class="mcf-poster" style="background:linear-gradient(135deg,#1a1508,#302510)">⚡</div>
+      <div class="mcf-body">
+        <div class="mcf-tags"><span class="tag gold">Скоро</span><span class="tag">Триллер</span><span class="tag">18+</span></div>
+        <h3 class="mcf-title">Молчание Теней</h3>
+        <p class="mcf-desc">Детектив расследует серию необъяснимых исчезновений в маленьком городке, где все жители скрывают тёмные секреты.</p>
+        <div class="mcf-footer"><span class="mcf-rating">★ — / 10</span><span class="mcf-info">2ч 05м · Германия · 2026</span></div>
+      </div>
+    </div>
+
+    <div class="movie-card-full" data-genre="sci" data-status="soon" onclick="location.href='booking.html'">
+      <div class="mcf-poster" style="background:linear-gradient(135deg,#0a1520,#102030)">🤖</div>
+      <div class="mcf-body">
+        <div class="mcf-tags"><span class="tag gold">Скоро</span><span class="tag">Фантастика</span><span class="tag">12+</span></div>
+        <h3 class="mcf-title">Сознание 2.0</h3>
+        <p class="mcf-desc">В мире где сознание можно загрузить в цифровое пространство, один человек решает выбрать смерть вместо бессмертия.</p>
+        <div class="mcf-footer"><span class="mcf-rating">★ — / 10</span><span class="mcf-info">2ч 20м · Корея · 2026</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">LUM<span>IÈRE</span></span>
+      <p>Кинотеатр премиум-класса в Алматы. Лучшее кино в окружении роскоши и безупречного звука.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Навигация</h4>
+      <a href="../index.html">Главная</a><a href="movies.html">Репертуар</a>
+      <a href="booking.html">Купить билет</a><a href="about.html">О нас</a>
+    </div>
+    <div class="footer-col">
+      <h4>Услуги</h4>
+      <a href="#">Аренда зала</a><a href="#">Корпоративы</a>
+      <a href="#">VIP-просмотр</a><a href="#">Подарочные карты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Помощь</h4>
+      <a href="support.html">Тех. поддержка</a><a href="support.html">Возврат билетов</a>
+      <a href="support.html">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Lumière. Все права защищены.</p>
+    <p>Политика конфиденциальности · Условия использования</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span class="toast-icon" id="toastIcon">✓</span><span id="toastMsg"></span></div>
+<script src="../main.js"></script>
+</body>
+</html>
